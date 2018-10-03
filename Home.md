@@ -3,7 +3,7 @@ El objetivo de este programa es mostrar una arquitectura de desarrollo más robu
 
 Cuenta con los siguientes objetos de desarrollo:
 
-* **Y_REPORT_EXAMPLE:** Programa de ejemplo pricipal
+* **Y_REPORT_EXAMPLE:** Programa de ejemplo principal
 * **Y_REPORT_EXAMPLE_EVE:** Manejo de eventos del programa
 * **Y_REPORT_EXAMPLE_F01:** Implementación de clases
 * **Y_REPORT_EXAMPLE_TOP:** Definición de clases
