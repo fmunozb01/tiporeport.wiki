@@ -1,4 +1,6 @@
 # Programa tipo report
+El objetivo de este programa es mostrar una arquitectura de desarrollo más robusta, esta arquitectura tiene como base el patrón de diseño MVC, el principio de diseño separación de intereses y por último pero no menos importante el principio KISS.
+
 Cuenta con los siguientes objetos de desarrollo:
 
 * **Y_REPORT_EXAMPLE:** Programa de ejemplo pricipal
